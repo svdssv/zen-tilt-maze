@@ -1,0 +1,24 @@
+
+{
+  "name": "禅意迷宫",
+  "short_name": "禅意迷宫",
+  "description": "基于重力感应的禅意大理石迷宫游戏。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "fullscreen": true,
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3563/3563395.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "permissions": {
+    "deviceorientation": {
+      "description": "用于检测手机倾斜以控制球体滚动"
+    }
+  }
+}
